@@ -1,26 +1,28 @@
 # Chinese, Japanese and Vietnamese decks for Anki
 
-Three big vocabulary decks with clear meanings, many example sentences and new words. Improvements arrive as free updates
-inside Anki, and **your own notes and your study progress are never touched**.
+Three big vocabulary decks with clear meanings, many example sentences and new words, plus a small add-on that keeps them up to date.
+**Your own notes and your study progress are never touched.**
 
-You need Anki on a computer (Windows, Mac or Linux). It takes about 10 minutes.
+## Download: one page, everything on it
 
-## Step by step
+### **[Go to the download page](https://github.com/0Duc0/anki-language-decks/releases/latest)**
 
-**Step 1: install the add-on (one time)**
-1. Open the [add-on page](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager). Scroll down to **Assets** and click the file that ends in `.ankiaddon`. It downloads.
-2. In Anki click **Tools → Add-ons → Install from file…**, choose that file, then close and reopen Anki.
+Scroll down to **Assets**. You need two files:
+- the deck of your language: `chinese-deck…`, `japanese-deck…` or `vietnamese-deck…` (`.apkg`)
+- the add-on: `tsun_language_decks…` (`.ankiaddon`)
 
-**Step 2: get the deck (skip this if you already have the decks)**
-1. Open [Complete decks](https://github.com/0Duc0/anki-language-decks/releases/tag/decks-2026-11-19). Under **Assets** click the file for your language: `vietnamese-deck…`, `japanese-deck…` or `chinese-deck…` (the Chinese one is large, 571 MB).
-2. Double-click the downloaded file. Anki opens and imports it.
+## Install (about 5 minutes, Anki on a computer)
 
-**Step 3: get the newest improvements**
-1. In Anki click **Tools → Tsun Language Decks Manager…**, then **Check for updates**.
-2. It says "No update files in the folder". Click **Check GitHub instead**.
-3. It lists what will change for each language. Click **Back up and update**. Anki saves a full backup first.
+1. In Anki click **Tools → Add-ons → Install from file…**, choose the `.ankiaddon` file, then close and reopen Anki.
+2. Double-click the `.apkg` file. Anki imports the deck.
 
-Do step 3 again whenever a new update is published (the [Releases page](https://github.com/0Duc0/anki-language-decks/releases) shows when). Each update contains everything from the earlier ones.
+That's it. You can already study.
+
+## Updates later
+
+When a new update is published, the download page shows it. Then in Anki:
+**Tools → Tsun Language Decks Manager… → Check for updates → Check GitHub instead → Back up and update.**
+Anki saves a full backup first. Each update contains everything from the earlier ones.
 
 ## Questions
 
@@ -29,7 +31,7 @@ Do step 3 again whenever a new update is published (the [Releases page](https://
 - **Do I need to re-sync with AnkiWeb?** No special sync is needed. Sync as usual.
 - **Something went wrong?** Open an issue on this page, or restore the backup Anki made before the update.
 
-## The complete decks (files in step 2)
+## What is in the decks
 
 | Deck | File | Notes |
 |---|---|---|
