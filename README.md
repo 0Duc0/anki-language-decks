@@ -2,7 +2,7 @@
 
 Content updates for three large Anki vocabulary decks: better main meanings, many more example sentences and
 new words. The updates are applied inside Anki with the
-[Card Redesign](https://github.com/0Duc0/anki-tools/tree/main/card-redesign) add-on, which keeps your own notes and your learning
+[Tsun Language Decks Manager](https://github.com/0Duc0/anki-tools/tree/main/language-decks-manager) add-on, which keeps your own notes and your learning
 progress exactly as they are.
 
 **Downloads**
@@ -69,7 +69,7 @@ Heisig decks are not touched.
 ## How to apply an update
 
 1. Install or update **Card Redesign** (2.0 or newer) from its
-   [release page](https://github.com/0Duc0/anki-tools/releases?q=card-redesign) and restart Anki.
+   [release page](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager) and restart Anki.
 2. Download the update file for your language.
 3. *Tools › Card redesign… › Deck update › Choose file…*, then **Check**. The check shows what would change and
    writes nothing.
@@ -102,7 +102,7 @@ pip install anki fugashi unidic-lite jieba opencc-python-reimplemented
 tools/download_corpora.sh                       # → corpora/
 python pipeline/corpora.py vi ja zh            # → data/corpus/<lang>.tsv.gz (cleaned pairs)
 export DECKS=/path/to/collections              # vn.anki2, jp.anki2, cn_raw.anki2
-export CARD_REDESIGN=/path/to/anki-tools/card-redesign/card_redesign
+export CARD_REDESIGN=/path/to/anki-tools/language-decks-manager/tsun_language_decks
 
 # Vietnamese
 python pipeline/vietnamese/scan.py             # sentence evidence per word and meaning
