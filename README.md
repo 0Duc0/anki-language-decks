@@ -8,7 +8,7 @@ progress exactly as they are.
 **Downloads**
 
 - **Already have the decks?** Use the [latest release](../../releases/latest) – one update file per language
-  (`*.json.gz`), applied with Card Redesign (*Tools → Card Redesign → Check for updates*).
+  (`*.json.gz`), applied with Tsun Language Decks Manager (*Tools → Tsun Language Decks Manager… → Check for updates*). The files are **cumulative**: always take the newest one, it also covers everything before it.
 - **New to the decks?** Import the complete decks from
   [Complete decks 2026-11-19](../../releases/tag/decks-2026-11-19) (`*.apkg`, without any review history),
   then run the update above once.
@@ -68,12 +68,12 @@ Heisig decks are not touched.
 
 ## How to apply an update
 
-1. Install or update **Card Redesign** (2.0 or newer) from its
+1. Install **Tsun Language Decks Manager** (1.0.0 or newer; formerly *Card Redesign*) from its
    [release page](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager) and restart Anki.
 2. Download the update file for your language.
-3. *Tools › Card redesign… › Deck update › Choose file…*, then **Check**. The check shows what would change and
-   writes nothing.
-4. **Back up and apply**. Anki makes a full backup first. The Vietnamese update takes about 15 seconds.
+3. *Tools › Tsun Language Decks Manager… › Check for updates* (or *Choose file…* under Advanced), then **Check**. The check
+   shows what would change and writes nothing. Apply only the newest file per language: update files are cumulative.
+4. **Back up and update**. Anki makes a full backup first. The Vietnamese update takes about 15 seconds.
 5. Sync as usual – no full sync is needed.
 
 What is guaranteed:
