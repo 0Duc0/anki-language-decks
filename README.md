@@ -20,8 +20,8 @@ That's it. You can already study.
 
 ## Updates later
 
-When a new update is published, the download page shows it. Then in Anki:
-**Tools → Tsun Language Decks Manager… → Check for updates → Check GitHub instead → Back up and update.**
+Anki tells you at start-up when something new is published (an update for the add-on or for your decks), and asks before it does anything.
+You can also check yourself: **Tools → Tsun Language Decks Manager… → Check for updates**, then **Back up and update**.
 Anki saves a full backup first. Each update contains everything from the earlier ones.
 
 ## Questions
@@ -88,8 +88,8 @@ Heisig decks are not touched.
 
 ## How to apply an update (details)
 
-1. Make sure the add-on is installed (see the top of this page).
-2. *Tools › Tsun Language Decks Manager… › Check for updates*. If it finds nothing in the update folder, click **Check GitHub instead**. (Advanced: **Choose file…** applies a downloaded update file.) The check shows what would change and writes nothing.
+1. *Tools › Tsun Language Decks Manager… › Check for updates*. It reads the newest release on GitHub; if a newer add-on version exists it offers to install it (restart Anki afterwards).
+2. The check shows what would change and writes nothing. (Advanced: **Use a local folder…** reads update files from a folder, **Choose file…** applies a downloaded file.)
 3. **Back up and update**. Anki makes a full backup first. The Vietnamese update takes about 15 seconds.
 4. Sync as usual – no full sync is needed.
 
