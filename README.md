@@ -86,14 +86,11 @@ Production card (English → Vietnamese) with the new context hint, and a new wo
 
 Heisig decks are not touched.
 
-## How to apply an update
+## How to apply an update (details)
 
-1. Install **Tsun Language Decks Manager** (1.0.0 or newer; formerly *Card Redesign*) from its
-   [release page](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager) and restart Anki.
-2. Download the update file for your language.
-3. *Tools › Tsun Language Decks Manager… › Check for updates* (or *Choose file…* under Advanced), then **Check**. The check
-   shows what would change and writes nothing. Apply only the newest file per language: update files are cumulative.
-4. **Back up and update**. Anki makes a full backup first. The Vietnamese update takes about 15 seconds.
+1. Make sure the add-on is installed (see the top of this page).
+2. *Tools › Tsun Language Decks Manager… › Check for updates*. If it finds nothing in the update folder, click **Check GitHub instead**. (Advanced: **Choose file…** applies a downloaded update file.) The check shows what would change and writes nothing.
+3. **Back up and update**. Anki makes a full backup first. The Vietnamese update takes about 15 seconds.
 5. Sync as usual – no full sync is needed.
 
 What is guaranteed:
