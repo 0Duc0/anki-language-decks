@@ -1,17 +1,18 @@
-# Language decks: Vietnamese, Japanese, Chinese
+# Language decks: Chinese, Japanese, Vietnamese
 
-Content updates for three large Anki vocabulary decks: better main meanings, many more example sentences and
-new words. The updates are applied inside Anki with the
-[Tsun Language Decks Manager](https://github.com/0Duc0/anki-tools/tree/main/language-decks-manager) add-on, which keeps your own notes and your learning
-progress exactly as they are.
+Three large Anki vocabulary decks (CC-CEDICT, JMdict, Kaikki/Wiktionary) with better meanings, many more example sentences
+and new words. Updates are installed inside Anki and never touch your own notes or your learning progress.
 
-**Downloads**
+## What do I need?
 
-- **Already have the decks?** Use the [latest release](../../releases/latest) – one update file per language
-  (`*.json.gz`), applied with Tsun Language Decks Manager (*Tools → Tsun Language Decks Manager… → Check for updates*). The files are **cumulative**: always take the newest one, it also covers everything before it.
-- **New to the decks?** Import the complete decks from
-  [Complete decks 2026-11-19](../../releases/tag/decks-2026-11-19) (`*.apkg`, without any review history),
-  then run the update above once.
+| You are… | Do this |
+|---|---|
+| **New: you don't have the decks yet** | 1. Download the deck for your language from [Complete decks](https://github.com/0Duc0/anki-language-decks/releases/tag/decks-2026-11-19) and import it (double-click the `.apkg`).<br>2. Install the add-on [Tsun Language Decks Manager](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager).<br>3. Download the newest [deck update](https://github.com/0Duc0/anki-language-decks/releases/latest) and apply it (steps below). |
+| **I already have the decks** | 1. Install or update [Tsun Language Decks Manager](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager) (1.0.0 or newer).<br>2. Download the newest [deck update](https://github.com/0Duc0/anki-language-decks/releases/latest) and apply it (steps below). |
+
+The update file of a release always contains everything from the earlier ones, so you only ever need the newest one.
+
+### Complete decks (for new users)
 
 | Deck | File | Notes |
 |---|---|---|
