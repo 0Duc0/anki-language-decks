@@ -91,7 +91,7 @@ Heisig decks are not touched.
 1. Make sure the add-on is installed (see the top of this page).
 2. *Tools › Tsun Language Decks Manager… › Check for updates*. If it finds nothing in the update folder, click **Check GitHub instead**. (Advanced: **Choose file…** applies a downloaded update file.) The check shows what would change and writes nothing.
 3. **Back up and update**. Anki makes a full backup first. The Vietnamese update takes about 15 seconds.
-5. Sync as usual – no full sync is needed.
+4. Sync as usual – no full sync is needed.
 
 What is guaranteed:
 
