@@ -1,18 +1,35 @@
-# Language decks: Chinese, Japanese, Vietnamese
+# Chinese, Japanese and Vietnamese decks for Anki
 
-Three large Anki vocabulary decks (CC-CEDICT, JMdict, Kaikki/Wiktionary) with better meanings, many more example sentences
-and new words. Updates are installed inside Anki and never touch your own notes or your learning progress.
+Three big vocabulary decks with clear meanings, many example sentences and new words. Improvements arrive as free updates
+inside Anki, and **your own notes and your study progress are never touched**.
 
-## What do I need?
+You need Anki on a computer (Windows, Mac or Linux). It takes about 10 minutes.
 
-| You are… | Do this |
-|---|---|
-| **New: you don't have the decks yet** | 1. Download the deck for your language from [Complete decks](https://github.com/0Duc0/anki-language-decks/releases/tag/decks-2026-11-19) and import it (double-click the `.apkg`).<br>2. Install the add-on [Tsun Language Decks Manager](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager).<br>3. Download the newest [deck update](https://github.com/0Duc0/anki-language-decks/releases/latest) and apply it (steps below). |
-| **I already have the decks** | 1. Install or update [Tsun Language Decks Manager](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager) (1.0.0 or newer).<br>2. Download the newest [deck update](https://github.com/0Duc0/anki-language-decks/releases/latest) and apply it (steps below). |
+## Step by step
 
-The update file of a release always contains everything from the earlier ones, so you only ever need the newest one.
+**Step 1: install the add-on (one time)**
+1. Open the [add-on page](https://github.com/0Duc0/anki-tools/releases?q=language-decks-manager). Scroll down to **Assets** and click the file that ends in `.ankiaddon`. It downloads.
+2. In Anki click **Tools → Add-ons → Install from file…**, choose that file, then close and reopen Anki.
 
-### Complete decks (for new users)
+**Step 2: get the deck (skip this if you already have the decks)**
+1. Open [Complete decks](https://github.com/0Duc0/anki-language-decks/releases/tag/decks-2026-11-19). Under **Assets** click the file for your language: `vietnamese-deck…`, `japanese-deck…` or `chinese-deck…` (the Chinese one is large, 571 MB).
+2. Double-click the downloaded file. Anki opens and imports it.
+
+**Step 3: get the newest improvements**
+1. In Anki click **Tools → Tsun Language Decks Manager…**, then **Check for updates**.
+2. It says "No update files in the folder". Click **Check GitHub instead**.
+3. It lists what will change for each language. Click **Back up and update**. Anki saves a full backup first.
+
+Do step 3 again whenever a new update is published (the [Releases page](https://github.com/0Duc0/anki-language-decks/releases) shows when). Each update contains everything from the earlier ones.
+
+## Questions
+
+- **Will I lose my progress or my notes?** No. Review history, due dates and your own notes are never changed. If you edited a field yourself, the update leaves it as it is.
+- **Can I undo an update?** Yes: *Tools → Tsun Language Decks Manager… → Undo last update*.
+- **Do I need to re-sync with AnkiWeb?** No special sync is needed. Sync as usual.
+- **Something went wrong?** Open an issue on this page, or restore the backup Anki made before the update.
+
+## The complete decks (files in step 2)
 
 | Deck | File | Notes |
 |---|---|---|
